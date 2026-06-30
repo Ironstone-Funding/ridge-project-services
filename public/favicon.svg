@@ -1,0 +1,4 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="32,2 58,2 71,32 58,62 32,62 19,32" fill="#071633" stroke="#BA8F2F" stroke-width="2" transform="translate(-7,0)"/>
+  <text x="32" y="41" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="32">R</text>
+</svg>

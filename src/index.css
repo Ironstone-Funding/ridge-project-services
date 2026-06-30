@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-navy leading-relaxed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold leading-tight;
+  }
+
+  ::selection {
+    background-color: #BA8F2F;
+    color: #FFFFFF;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-gold;
+  }
+}
+
+@layer components {
+  .skip-to-content {
+    @apply absolute -top-full left-4 z-[100] bg-gold text-navy font-semibold px-4 py-2 rounded-b-md;
+    @apply focus:top-0 transition-all;
+  }
+}
